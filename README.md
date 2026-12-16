@@ -66,7 +66,7 @@ The **bot mitigation & CAPTCHA market** is estimated at **$8–12B annually** (2
 
 ## Open-Source GitHub Projects 💻
 
-| Project | ⭐ Stars | Description | License | Primary Use Case |
+| Project | ⭐ GitHub_Stars | Description | License | Primary Use Case |
 |---------|---------|-------------|---------|------------------|
 | **[CrowdSec](https://github.com/crowdsecurity/crowdsec)** | [![GitHub Repo stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers) | Collaborative IPS/IDS analyzing behaviors & crowdsourcing threat intel; CAPTCHA/bouncer integrations for nginx, Traefik, WordPress | MIT | Self-hosted crowd-sourced bot mitigation with community blocklists |
 | **[mCaptcha](https://github.com/mCaptcha/mCaptcha)** | [![GitHub Repo stars](https://img.shields.io/github/stars/mCaptcha/mCaptcha?style=social&color=white)](https://github.com/mCaptcha/mCaptcha/stargazers) | Rust-based, self-hosted PoW CAPTCHA backend with seamless UX; no cookies, no fingerprinting, no vendor data sharing; >1M challenges/min | AGPL-3.0 | High-performance self-hosted PoW CAPTCHA for privacy-focused teams wanting full control |
@@ -86,7 +86,7 @@ The **bot mitigation & CAPTCHA market** is estimated at **$8–12B annually** (2
 | **[Nawa CAPTCHA](https://github.com/oriebalzyuot96/nawa-captcha)** | [![GitHub Repo stars](https://img.shields.io/github/stars/oriebalzyuot96/nawa-captcha?style=social&color=white)](https://github.com/oriebalzyuot96/nawa-captcha/stargazers) | Self-hosted, accessible puzzle CAPTCHA with 38 challenge types, audio challenge, 3D themes; open-source reCAPTCHA/hCaptcha/Turnstile alternative for React, Vue, Svelte, Angular & HTML | MIT | Accessible visual puzzle CAPTCHA with broad framework support |
 | **[Shield CAPTCHA](https://github.com/ildrm/shield-captcha)** | [![GitHub Repo stars](https://img.shields.io/github/stars/ildrm/shield-captcha?style=social&color=white)](https://github.com/ildrm/shield-captcha/stargazers) | Privacy-first, self-hosted CAPTCHA with 100 challenge types, adaptive risk scoring, SHA-256 PoW, audio CAPTCHA, single-use tokens, lightweight JS widget without tracking cookies | GPL-2.0 | Feature-rich self-hosted CAPTCHA with multiple challenge types and risk scoring |
 
-> **Sorting**: By GitHub star count (descending). Star badges link to each repo's stargazers page. CrowdSec (16K+) leads as a broader security platform; mCaptcha (2.5K+) is the top dedicated PoW CAPTCHA; FCaptcha (312), Prosopo (304), Cap, ALTCHA, Botbuster form the PoW ecosystem; Synapse Shield, Cerno add behavioral biometrics; Dots, GateCHA, MentaCAPTCHA, Nawa, Shield CAPTCHA offer specialized approaches; OpenPorte/Raptcha cover WordPress; Traefik CrowdSec Bouncer provides infrastructure integration.
+> **Sorting**: By GitHub Stars_Count (descending). Stars_Badges link to each repo's stargazers page. CrowdSec (16K+) leads as a broader security platform; mCaptcha (2.5K+) is the top dedicated PoW CAPTCHA; FCaptcha (312), Prosopo (304), Cap, ALTCHA, Botbuster form the PoW ecosystem; Synapse Shield, Cerno add behavioral biometrics; Dots, GateCHA, MentaCAPTCHA, Nawa, Shield CAPTCHA offer specialized approaches; OpenPorte/Raptcha cover WordPress; Traefik CrowdSec Bouncer provides infrastructure integration.
 
 ### Additional Notable Projects
 
